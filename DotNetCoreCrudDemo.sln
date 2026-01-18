@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CrudApi", "CrudApi\CrudApi.csproj", "{BD3B5E36-A374-4DB1-8A84-1C065A7FD8B3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CrudMvc", "CrudMvc\CrudMvc.csproj", "{73DBC33B-448B-490F-A649-724AC2B5EF01}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BD3B5E36-A374-4DB1-8A84-1C065A7FD8B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD3B5E36-A374-4DB1-8A84-1C065A7FD8B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD3B5E36-A374-4DB1-8A84-1C065A7FD8B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD3B5E36-A374-4DB1-8A84-1C065A7FD8B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{73DBC33B-448B-490F-A649-724AC2B5EF01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{73DBC33B-448B-490F-A649-724AC2B5EF01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{73DBC33B-448B-490F-A649-724AC2B5EF01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{73DBC33B-448B-490F-A649-724AC2B5EF01}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C249A381-CBFF-4367-A6EB-0004A89AD8B1}
+	EndGlobalSection
+EndGlobal

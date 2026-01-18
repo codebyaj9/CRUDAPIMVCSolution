@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "CrudApi\\CrudApi.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "CrudMvc\\CrudMvc.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

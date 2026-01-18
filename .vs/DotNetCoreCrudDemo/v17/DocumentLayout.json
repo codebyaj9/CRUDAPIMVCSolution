@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MyCorDotN\\DotNetCoreCrudDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BD3B5E36-A374-4DB1-8A84-1C065A7FD8B3}|CrudApi\\CrudApi.csproj|d:\\mycordotn\\dotnetcorecruddemo\\crudapi\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD3B5E36-A374-4DB1-8A84-1C065A7FD8B3}|CrudApi\\CrudApi.csproj|solutionrelative:crudapi\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73DBC33B-448B-490F-A649-724AC2B5EF01}|CrudMvc\\CrudMvc.csproj|d:\\mycordotn\\dotnetcorecruddemo\\crudmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73DBC33B-448B-490F-A649-724AC2B5EF01}|CrudMvc\\CrudMvc.csproj|solutionrelative:crudmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD3B5E36-A374-4DB1-8A84-1C065A7FD8B3}|CrudApi\\CrudApi.csproj|d:\\mycordotn\\dotnetcorecruddemo\\crudapi\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD3B5E36-A374-4DB1-8A84-1C065A7FD8B3}|CrudApi\\CrudApi.csproj|solutionrelative:crudapi\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73DBC33B-448B-490F-A649-724AC2B5EF01}|CrudMvc\\CrudMvc.csproj|d:\\mycordotn\\dotnetcorecruddemo\\crudmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73DBC33B-448B-490F-A649-724AC2B5EF01}|CrudMvc\\CrudMvc.csproj|solutionrelative:crudmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73DBC33B-448B-490F-A649-724AC2B5EF01}|CrudMvc\\CrudMvc.csproj|d:\\mycordotn\\dotnetcorecruddemo\\crudmvc\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73DBC33B-448B-490F-A649-724AC2B5EF01}|CrudMvc\\CrudMvc.csproj|solutionrelative:crudmvc\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73DBC33B-448B-490F-A649-724AC2B5EF01}|CrudMvc\\CrudMvc.csproj|d:\\mycordotn\\dotnetcorecruddemo\\crudmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{73DBC33B-448B-490F-A649-724AC2B5EF01}|CrudMvc\\CrudMvc.csproj|solutionrelative:crudmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD3B5E36-A374-4DB1-8A84-1C065A7FD8B3}|CrudApi\\CrudApi.csproj|d:\\mycordotn\\dotnetcorecruddemo\\crudapi\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD3B5E36-A374-4DB1-8A84-1C065A7FD8B3}|CrudApi\\CrudApi.csproj|solutionrelative:crudapi\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD3B5E36-A374-4DB1-8A84-1C065A7FD8B3}|CrudApi\\CrudApi.csproj|d:\\mycordotn\\dotnetcorecruddemo\\crudapi\\migrations\\20260118140506_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD3B5E36-A374-4DB1-8A84-1C065A7FD8B3}|CrudApi\\CrudApi.csproj|solutionrelative:crudapi\\migrations\\20260118140506_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD3B5E36-A374-4DB1-8A84-1C065A7FD8B3}|CrudApi\\CrudApi.csproj|d:\\mycordotn\\dotnetcorecruddemo\\crudapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD3B5E36-A374-4DB1-8A84-1C065A7FD8B3}|CrudApi\\CrudApi.csproj|solutionrelative:crudapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD3B5E36-A374-4DB1-8A84-1C065A7FD8B3}|CrudApi\\CrudApi.csproj|d:\\mycordotn\\dotnetcorecruddemo\\crudapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD3B5E36-A374-4DB1-8A84-1C065A7FD8B3}|CrudApi\\CrudApi.csproj|solutionrelative:crudapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD3B5E36-A374-4DB1-8A84-1C065A7FD8B3}|CrudApi\\CrudApi.csproj|d:\\mycordotn\\dotnetcorecruddemo\\crudapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BD3B5E36-A374-4DB1-8A84-1C065A7FD8B3}|CrudApi\\CrudApi.csproj|solutionrelative:crudapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\MyCorDotN\\DotNetCoreCrudDemo\\CrudMvc\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "CrudMvc\\Models\\Employee.cs",
+              "ToolTip": "D:\\MyCorDotN\\DotNetCoreCrudDemo\\CrudMvc\\Models\\Employee.cs",
+              "RelativeToolTip": "CrudMvc\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T15:32:52.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "D:\\MyCorDotN\\DotNetCoreCrudDemo\\CrudApi\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "CrudApi\\Controllers\\EmployeesController.cs",
+              "ToolTip": "D:\\MyCorDotN\\DotNetCoreCrudDemo\\CrudApi\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "CrudApi\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAkwBcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T14:15:19.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\MyCorDotN\\DotNetCoreCrudDemo\\CrudApi\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "CrudApi\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "D:\\MyCorDotN\\DotNetCoreCrudDemo\\CrudApi\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "CrudApi\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T14:11:05.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20260118140506_InitialCreate.cs",
+              "DocumentMoniker": "D:\\MyCorDotN\\DotNetCoreCrudDemo\\CrudApi\\Migrations\\20260118140506_InitialCreate.cs",
+              "RelativeDocumentMoniker": "CrudApi\\Migrations\\20260118140506_InitialCreate.cs",
+              "ToolTip": "D:\\MyCorDotN\\DotNetCoreCrudDemo\\CrudApi\\Migrations\\20260118140506_InitialCreate.cs",
+              "RelativeToolTip": "CrudApi\\Migrations\\20260118140506_InitialCreate.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwBcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T14:05:06.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MyCorDotN\\DotNetCoreCrudDemo\\CrudApi\\Program.cs",
+              "RelativeDocumentMoniker": "CrudApi\\Program.cs",
+              "ToolTip": "D:\\MyCorDotN\\DotNetCoreCrudDemo\\CrudApi\\Program.cs",
+              "RelativeToolTip": "CrudApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T14:02:37.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\MyCorDotN\\DotNetCoreCrudDemo\\CrudApi\\appsettings.json",
+              "RelativeDocumentMoniker": "CrudApi\\appsettings.json",
+              "ToolTip": "D:\\MyCorDotN\\DotNetCoreCrudDemo\\CrudApi\\appsettings.json",
+              "RelativeToolTip": "CrudApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-18T13:53:55.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\MyCorDotN\\DotNetCoreCrudDemo\\CrudApi\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "CrudApi\\Models\\Employee.cs",
+              "ToolTip": "D:\\MyCorDotN\\DotNetCoreCrudDemo\\CrudApi\\Models\\Employee.cs",
+              "RelativeToolTip": "CrudApi\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T13:54:31.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MyCorDotN\\DotNetCoreCrudDemo\\CrudMvc\\Program.cs",
+              "RelativeDocumentMoniker": "CrudMvc\\Program.cs",
+              "ToolTip": "D:\\MyCorDotN\\DotNetCoreCrudDemo\\CrudMvc\\Program.cs",
+              "RelativeToolTip": "CrudMvc\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T15:41:39.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\MyCorDotN\\DotNetCoreCrudDemo\\CrudMvc\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "CrudMvc\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\MyCorDotN\\DotNetCoreCrudDemo\\CrudMvc\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "CrudMvc\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T15:44:57.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\MyCorDotN\\DotNetCoreCrudDemo\\CrudMvc\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CrudMvc\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\MyCorDotN\\DotNetCoreCrudDemo\\CrudMvc\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CrudMvc\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAwCkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T15:52:58.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\MyCorDotN\\DotNetCoreCrudDemo\\CrudApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CrudApi\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\MyCorDotN\\DotNetCoreCrudDemo\\CrudApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CrudApi\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T13:56:42.657Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
