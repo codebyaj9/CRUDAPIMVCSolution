@@ -6,6 +6,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace CrudApi.Controllers
 {
+    //API controller
     [Route("api/[controller]")]
     [ApiController]
     public class EmployeesController : ControllerBase
